@@ -1,0 +1,44 @@
+{
+  "name": "devhsarp-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build && wrangler dev",
+    "build": "tsc -b && vite build",
+    "preview": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "@radix-ui/react-checkbox": "^1.4.6",
+    "@radix-ui/react-dialog": "^1.3.6",
+    "@radix-ui/react-popover": "^1.4.1",
+    "@radix-ui/react-radio-group": "^1.5.6",
+    "@radix-ui/react-select": "^2.5.1",
+    "@radix-ui/react-slider": "^1.7.1",
+    "@radix-ui/react-switch": "^1.4.6",
+    "@radix-ui/react-tooltip": "^1.5.1",
+    "@vitejs/plugin-react": "latest",
+    "better-auth": "^1.7.32",
+    "date-fns": "^4.4.0",
+    "framer-motion": "latest",
+    "kysely-d1": "^0.4.0",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-day-picker": "^10.0.3",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "recharts": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest",
+    "wrangler": "^4.177.0"
+  }
+}
